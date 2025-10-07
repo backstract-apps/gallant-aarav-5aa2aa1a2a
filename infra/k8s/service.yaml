@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gallant-aarav-5aa2aa1a2a-srv
+spec:
+  selector:
+    app: gallant-aarav-5aa2aa1a2a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
